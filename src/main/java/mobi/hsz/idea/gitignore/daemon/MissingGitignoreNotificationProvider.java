@@ -138,7 +138,7 @@ public class MissingGitignoreNotificationProvider implements EditorNotificationP
             if (directory != null) {
                 try {
                     PsiFile file = new CreateFileCommandAction(project, directory, fileType).execute();
-                    FileEditorManager.getInstance(project).openFile(file.getVirtualFile(), true);
+                    FileEditorManager.getInstance(project).openFileAsync(file.getVirtualFile(), true);
                     new GeneratorDialog(project, file).show();
                 } catch (Throwable throwable) {
                     throwable.printStackTrace();

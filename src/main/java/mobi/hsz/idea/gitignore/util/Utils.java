@@ -172,7 +172,7 @@ public class Utils {
      * @param file    file to open
      */
     public static void openFile(@Nonnull Project project, @Nonnull VirtualFile file) {
-        FileEditorManager.getInstance(project).openFile(file, true);
+        FileEditorManager.getInstance(project).openFileAsync(file, true);
     }
 
     /**
